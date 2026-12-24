@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{{HEAD}}
+<style>
+{{FONTS}}
+{{CSS}}
+</style>
+</head>
+<body>
+<header id="bar" hidden>
+<div><span id="where"></span><button type="button" id="homeBtn">शुरू से</button></div>
+<div id="track" style="max-width:none;padding:0;display:block"><div id="fill"></div></div>
+<div id="leave" hidden style="max-width:none;display:block"><div><p>शुरू से करने पर आपके सारे जवाब मिट जाएँगे।</p><button type="button" id="stay">यहीं रहें</button><button type="button" id="go">मिटाकर शुरू से करें</button></div></div>
+</header>
+<main id="app"></main>
+<noscript><p style="padding:20px">यह ऐप चलाने के लिए ब्राउज़र में जावास्क्रिप्ट चालू करें।</p></noscript>
+<script>
+const PREVIEW = {{PREVIEW}};
+{{TEMPLATES}}
+{{APP}}
+</script>
+</body>
+</html>
